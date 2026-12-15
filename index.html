@@ -22,7 +22,7 @@
 
   <section class="card world" data-name="worldspan">
     <h2>Worldspan</h2>
-    <div class="globe"></div>
+    <canvas class="globe" id="globe" width="520" height="520" aria-label="Rotating globe"></canvas>
     <div class="cap">Ho Chi Minh City (VN)<br>Shizuoka · Fukuoka (JP)</div>
   </section>
 
@@ -41,11 +41,7 @@
   <section class="card stats" data-name="statistic">
     <h2>Some Statistic</h2><hr>
     <div class="mile"><span>Experience</span><span>9+ yrs</span></div>
-    <div class="mile"><span>Team</span><span>15 (11 Dev + 4 QA)</span></div>
-    <div class="mile"><span>AWS cost</span><span>-87%</span></div>
-    <div class="mile"><span>Pipeline</span><span>12×</span></div>
-    <div class="mile"><span>Users</span><span>7,000+</span></div>
-    <svg class="wave" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q12 4 25 22T50 22T75 22T100 22T125 22T150 22T175 22T200 22V40H0Z" fill="#555"/><path d="M0 28Q12 10 25 28T50 28T75 28T100 28T125 28T150 28T175 28T200 28V40H0Z" fill="#ff4d00"/></svg>
+    <svg class="wave" viewBox="0 0 560 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path pathLength="1" d="M25 25.5V164C25 180.569 38.431 194 55 194C71.569 194 85 180.569 85 164V55.5C85 38.931 98.431 25.5 115 25.5C131.569 25.5 145 38.931 145 55.5V164C145 180.569 158.431 194 175 194C191.569 194 205 180.569 205 164V55.5C205 38.931 218.431 25.5 235 25.5C251.569 25.5 265 38.931 265 55.5V164C265 180.569 278.431 194 295 194C311.569 194 325 180.569 325 164V55.5C325 38.931 338.431 25.5 355 25.5C371.569 25.5 385 38.931 385 55.5V164C385 180.569 398.431 194 415 194C431.569 194 445 180.569 445 164V55.5C445 38.931 458.431 25.5 475 25.5C491.569 25.5 505 38.931 505 55.5V164C505 180.569 518.431 194 535 194C551.569 194 565 180.569 565 164V55.5" stroke="var(--wave-bg)" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="wave-on" pathLength="1" d="M25 25.5V164C25 180.569 38.431 194 55 194C71.569 194 85 180.569 85 164V55.5C85 38.931 98.431 25.5 115 25.5C131.569 25.5 145 38.931 145 55.5V164C145 180.569 158.431 194 175 194C191.569 194 205 180.569 205 164V55.5C205 38.931 218.431 25.5 235 25.5C251.569 25.5 265 38.931 265 55.5V164C265 180.569 278.431 194 295 194C311.569 194 325 180.569 325 164V55.5C325 38.931 338.431 25.5 355 25.5C371.569 25.5 385 38.931 385 55.5V164C385 180.569 398.431 194 415 194C431.569 194 445 180.569 445 164V55.5C445 38.931 458.431 25.5 475 25.5C491.569 25.5 505 38.931 505 55.5V164C505 180.569 518.431 194 535 194C551.569 194 565 180.569 565 164V55.5" stroke="#FF4D00" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
     <svg class="rsvg" viewBox="-125 -100 250 200" aria-label="Skill radar: Leadership 5, Architecture 5, Database 5, Cloud (AWS) 4, Backend (.NET) 4">
       <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
       <g fill="none" stroke="currentColor" stroke-opacity=".12"><polygon points="0,-80 76,-25 47,65 -47,65 -76,-25"/><polygon points="0,-53 51,-17 31,43 -31,43 -51,-17"/><polygon points="0,-27 25,-8 16,22 -16,22 -25,-8"/><path d="M0 0V-80M0 0L76-25M0 0L47 65M0 0L-47 65M0 0L-76-25"/></g>
@@ -70,7 +66,7 @@
 
   <section class="card mode" data-name="mode-switch">
     <small>Mode switch</small>
-    <button type="button" id="mode" class="switch" aria-label="Toggle light/dark"><span><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="#111"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+    <button type="button" id="mode" class="switch" aria-label="Toggle light/dark"><span><svg class="moon" viewBox="0 0 85 85"><path fill-rule="evenodd" clip-rule="evenodd" d="M50.0003 0.659719C47.5656 0.226208 45.0592 0 42.5 0C19.0279 0 0 19.0279 0 42.5C0 65.9721 19.0279 85 42.5 85C65.9721 85 85 65.9721 85 42.5C85 42.4467 84.9999 42.3935 84.9997 42.3403C65.1554 38.8069 50.077 21.5013 50.0003 0.659719Z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
   </section>
 
   </div>
@@ -83,7 +79,7 @@
 
   <section class="card clients" data-name="clients">
     <h2>Clients</h2>
-    <div class="marquee"><div><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span><span>Freelance (Macau)</span><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span><span>Freelance (Macau)</span></div></div>
+    <div class="cwrap"><svg class="cbg" viewBox="0 0 1631 339" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M20 284C8.9543 284 0 275.046 0 264V83.4917C0 78.1874 2.10714 73.1003 5.85787 69.3496L69.3496 5.85786C73.1003 2.10714 78.1874 0 83.4917 0H289C299.493 0 308 8.50659 308 19V19C308 30.0457 316.954 39 328 39H585C596.046 39 605 30.0457 605 19V19C605 8.50659 613.507 0 624 0H1611C1622.05 0 1631 8.95431 1631 20V319C1631 330.046 1622.05 339 1611 339H160.998C149.952 339 140.998 330.046 140.998 319V304C140.998 292.954 132.044 284 120.998 284H20Z" fill="var(--inv)"/></svg><div class="marquee"><div><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span><span>Freelance (Macau)</span><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span><span>Freelance (Macau)</span></div></div>
   </section>
 
 </main>
@@ -93,5 +89,6 @@
   <div class="ico"><button type="button" aria-label="Grid">▦</button></div>
 </nav>
 <script src="main.js"></script>
+<script type="module" src="globe.js"></script>
 </body>
 </html>
