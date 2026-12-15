@@ -11,3 +11,6 @@ function tick(){const n=new Date();
  $('ss').style.transform=`rotate(${s*6}deg)`;$('mm').style.transform=`rotate(${m*6}deg)`;$('hh').style.transform=`rotate(${h*30}deg)`}
 tick();setInterval(tick,1000);
 $('mode').onclick=()=>document.documentElement.classList.toggle('light');
+(function(){let o='';for(let i=0;i<60;i++){const big=i%5===0;o+=`<i class="tk${big?' big':''}" style="transform:rotate(${i*6}deg)"></i>`}
+ for(let n=1;n<=12;n++){const a=n*30*Math.PI/180;o+=`<span class="num" style="left:${50+36*Math.sin(a)}%;top:${50-36*Math.cos(a)}%">${n}</span>`}
+ $('marks').innerHTML=o})();
