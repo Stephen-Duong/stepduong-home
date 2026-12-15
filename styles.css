@@ -176,3 +176,12 @@ h2{font-size:12px}
 :root.light .switch span{background:transparent!important;color:var(--ink)}
 .switch{background:var(--card)}
 :root.light .switch{background:#f5f5f5}
+
+/* round 3b: mode switch animation like original (knob slides ~.5s, orange knob in light, no sun) */
+.switch{position:relative;padding:0!important;display:block}
+.switch span{position:absolute;top:8px;bottom:8px;height:auto!important;aspect-ratio:1;margin:0!important;left:calc(100% - 8px);transform:translateX(-100%);border-radius:50%;background:transparent!important;transition:left .5s ease,transform .5s ease,background-color .5s ease}
+.switch .sun{display:none!important}
+.switch .moon{display:block!important;width:100%;height:100%;color:#333;opacity:1;transition:opacity .5s ease}
+:root.light .switch span{left:8px;transform:translateX(0);background:#F05C00!important}
+:root.light .switch .moon{opacity:0}
+@media(max-width:480px){.switch span{top:6px;bottom:6px}}
