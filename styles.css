@@ -26,7 +26,7 @@ h2{font-size:13px;font-weight:400;color:var(--mute)}
 .arrow{position:absolute;top:6px;right:12px;font-size:44px;color:var(--mute)}
 .rows{margin-top:44px}.rows.bottom{position:absolute;left:14px;right:14px;bottom:14px;margin:0}
 .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:10px;color:var(--mute)}
-.row button{font-size:11px;font-weight:600;color:var(--ink)}
+.row button{font-size:11px;font-weight:600;color:var(--ink);min-height:44px;padding:0 8px}
 .social{display:flex;justify-content:center;gap:18px;font-size:22px;padding-top:12px;color:var(--mute)}
 .mile{display:flex;justify-content:space-between;color:var(--mute);margin-top:6px}
 .wave{height:36px;margin-top:12px;border-radius:20px;background:repeating-linear-gradient(90deg,var(--accent) 0 8px,transparent 8px 12px)}
@@ -62,3 +62,16 @@ h2{font-size:13px;font-weight:400;color:var(--mute)}
  .contact{min-height:330px}.clock{max-width:200px}
 }
 @media(max-width:480px){.bento{grid-template-columns:1fr}.intro,.mood,.clients{grid-column:auto!important}.tabs button{padding:8px 18px}}
+
+button{transition:opacity .2s,background .2s}
+.row button:hover,.social button:hover,.ico button:hover{opacity:.6}
+.tabs button:not(.on):hover{background:#2a2a2a;color:#fff}
+.switch:hover{border-color:var(--mute)}
+.card{transition:border-color .2s}.card:hover{border-color:#555}
+.social button{min-width:44px;min-height:44px}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:860px){
+ .contact{min-height:0}
+ .rows.bottom{position:static;margin-top:0}
+ .rows{margin-top:16px}
+}
