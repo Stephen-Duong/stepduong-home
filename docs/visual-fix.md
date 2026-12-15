@@ -16,7 +16,7 @@ Chỉ sửa giao diện; nội dung giữ theo `docs/content-map.md`.
 | V6 | Radar | Lưới mờ, viền màu chuyển (tím, xanh, vàng), nhãn có nền bo tròn | Viền hồng một màu, nhãn chữ trơn | Làm giống kiểu trang gốc; giữ 5 trục và điểm như cũ |
 | V7 | Statistic | Dải sóng cam/xám | Dải sọc cam | Đổi thành dải sóng; giữ 5 dòng số liệu |
 | V8 | Toàn trang | Vừa 1 màn hình 1280×720, không cuộn | Có thanh cuộn dọc ở 1280×720 | Vừa 1 màn hình ở desktop ≥1280×720 |
-| V9 | Download CV | — | Chưa có link | Gắn file `D:\1. Source\Stepwise\cv\Duong_Nhat_Tinh_CV.pdf` (chép vào `assets/`), mở tab mới |
+| V9 | Other (Contact) | Dòng "Other:" có link chữ "My Resume", cùng kiểu với "Email Me" (không phải nút), mở tab mới | Nút "Download CV (PDF)" tải file CV | (Người dùng chốt 15/12) Đổi thành link chữ "My Resume" trỏ tới `https://stepduong.io.vn`, mở tab mới (`target="_blank" rel="noopener noreferrer"`); bỏ nút Download CV và xoá `assets/Duong_Nhat_Tinh_CV.pdf` khỏi nhánh |
 
 ## Logo trong Clients (người dùng chốt 15/12)
 - Dùng logo các công ty đã làm; bỏ 3 logo tự vẽ, thay bằng logo chính thức tải về `assets/clients/`.
@@ -37,6 +37,6 @@ Chỉ sửa giao diện; nội dung giữ theo `docs/content-map.md`.
 4. Clients hiện logo chính thức của 5 công ty (Care Connect Vietnam, Care Connect Japan, FPT IS, FrieslandCampina, Vina Kyoei Steel), đúng màu gốc, đọc rõ trên nền ô, chạy ngang, không logo nào bị cắt, không có ảnh lỗi, không link ảnh từ web khác.
 5. Radar giữ 5 trục và điểm 5/5/5/4/4, nhãn không bị cắt ở 360px.
 6. Ở 1280×720 trang không có thanh cuộn.
-7. Nút Download CV mở đúng file PDF.
+7. Dòng "Other:" hiện link chữ "My Resume" cùng kiểu với "Email Me"; bấm vào mở https://stepduong.io.vn ở tab mới; trang không còn nút Download CV và repo không còn file CV PDF.
 8. Chụp màn hình bản mới cạnh trang gốc ở 1280×720: các ô V1–V7 cùng kiểu dáng.
 9. Ở 360px và 768px vẫn đạt tiêu chí 6 của `docs/content-map.md`.
