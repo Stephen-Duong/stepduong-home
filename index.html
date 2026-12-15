@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Team Lead and Solution Architect in Ho Chi Minh City. 9+ years in software engineering, 4+ years leading teams that deliver enterprise systems for Japanese customers.">
 <title>Duong Nhat Tinh — Team Lead · Solution Architect</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,7 +33,7 @@
       <div class="row"><span>E-mail:</span><a class="btn" href="mailto:duongnhattinh95@gmail.com">duongnhattinh95@gmail.com</a></div>
     </div>
     <div class="rows bottom">
-      <div class="row"><span>Other:</span><button type="button">Download CV (PDF)</button></div>
+      <div class="row"><span>Other:</span><a class="btn" href="assets/Duong_Nhat_Tinh_CV.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a></div>
       <div class="social"><a class="btn" href="https://www.linkedin.com/in/stepduong/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a></div>
     </div>
   </section>
@@ -43,7 +45,7 @@
     <div class="mile"><span>AWS cost</span><span>-87%</span></div>
     <div class="mile"><span>Pipeline</span><span>12×</span></div>
     <div class="mile"><span>Users</span><span>7,000+</span></div>
-    <div class="wave"></div>
+    <svg class="wave" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q12 4 25 22T50 22T75 22T100 22T125 22T150 22T175 22T200 22V40H0Z" fill="#555"/><path d="M0 28Q12 10 25 28T50 28T75 28T100 28T125 28T150 28T175 28T200 28V40H0Z" fill="#ff4d00"/></svg>
   </section>
 
   <section class="card current" data-name="currently-at">
@@ -61,28 +63,27 @@
 
   <section class="card radar" data-name="skills">
     <svg viewBox="-125 -100 250 200" aria-label="Skill radar: Leadership 5, Architecture 5, Database 5, Cloud (AWS) 4, Backend (.NET) 4">
-      <g fill="none" stroke="currentColor" stroke-opacity=".2">
-        <polygon points="0,-80 76,-25 47,65 -47,65 -76,-25"/><polygon points="0,-40 38,-12 24,32 -24,32 -38,-12"/>
-      </g>
-      <polygon points="0,-80 76,-25 47,65 -38,52 -61,-20" fill="rgba(255,120,200,.18)" stroke="#f0a"/>
-      <g font-size="8" fill="currentColor" text-anchor="middle"><text y="-86">Leadership</text><text x="88" y="-22">Architecture</text><text x="52" y="78">Database</text><text x="-52" y="78">Cloud (AWS)</text><text x="-88" y="-22">Backend (.NET)</text></g>
+      <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
+      <g fill="none" stroke="currentColor" stroke-opacity=".12"><polygon points="0,-80 76,-25 47,65 -47,65 -76,-25"/><polygon points="0,-53 51,-17 31,43 -31,43 -51,-17"/><polygon points="0,-27 25,-8 16,22 -16,22 -25,-8"/><path d="M0 0V-80M0 0L76-25M0 0L47 65M0 0L-47 65M0 0L-76-25"/></g>
+      <polygon points="0,-80 76,-25 47,65 -38,52 -61,-20" fill="url(#rg)" fill-opacity=".22" stroke="url(#rg)" stroke-width="2" stroke-linejoin="round"/>
+      <g font-size="9.5" fill="currentColor" text-anchor="middle"><g><rect x="-32.0" y="-94" width="64.0" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="0" y="-83.7">Leadership</text></g><g><rect x="46.8" y="-26" width="74.4" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="84" y="-15.7">Architecture</text></g><g><rect x="25.2" y="76" width="53.6" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="52" y="86.3">Database</text></g><g><rect x="-86.6" y="76" width="69.2" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="-52" y="86.3">Cloud (AWS)</text></g><g><rect x="-124.4" y="-26" width="84.8" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="-82" y="-15.7">Backend (.NET)</text></g></g>
     </svg>
   </section>
 
   <section class="card mode" data-name="mode-switch">
     <small>Mode switch</small>
-    <button type="button" id="mode" class="switch" aria-label="Toggle light/dark"><span></span></button>
+    <button type="button" id="mode" class="switch" aria-label="Toggle light/dark"><span><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="#111"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span></button>
   </section>
 
   <section class="card clock" data-name="clock">
-    <div class="face">
+    <div class="face"><div id="marks"></div>
       <i class="h" id="hh"></i><i class="m" id="mm"></i><i class="s" id="ss"></i><b></b>
     </div>
   </section>
 
   <section class="card clients" data-name="clients">
     <h2>Clients</h2>
-    <div class="marquee"><div><span>Care Connect Vietnam</span><span>Care Connect Japan</span><span>FPT Information System</span><span>Freelance (Macau)</span><span>Care Connect Vietnam</span><span>Care Connect Japan</span><span>FPT Information System</span><span>Freelance (Macau)</span></div></div>
+    <div class="marquee"><div><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam" height="40"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan (CAREKARTE)" height="40"><img src="assets/clients/fpt-is.svg" alt="FPT Information System" height="40"><span>Freelance (Macau)</span><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam" height="40"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan (CAREKARTE)" height="40"><img src="assets/clients/fpt-is.svg" alt="FPT Information System" height="40"><span>Freelance (Macau)</span></div></div>
   </section>
 
 </main>
