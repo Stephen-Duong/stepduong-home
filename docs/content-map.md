@@ -10,7 +10,8 @@ Ký hiệu: ✅ lấy từ CONTENT.md hoặc người dùng đã chốt · ⚠�
 | Intro – tên | Step Duong | Duong Nhat Tinh | ✅ Hero |
 | Intro – chức danh | Fullstack Developer | Team Lead · Solution Architect | ✅ Hero |
 | Intro – chữ gõ | developer. / designer. / builder. | team lead. / solution architect. / problem solver. | ✅ 2 từ đầu · ⚠️ từ thứ 3 |
-| Intro – câu giới thiệu | Placeholder… | 9+ years in software engineering, including 4+ years leading cross-functional teams that deliver enterprise-grade solutions for Japanese customers. | ✅ Hero lead |
+| Intro – câu giới thiệu | Placeholder… | Team Lead and Solution Architect in Ho Chi Minh City. 9+ years in software engineering, 4+ years leading teams that deliver enterprise systems for Japanese customers. | ✅ Meta › Description (người dùng chốt 2026-12-15, thay Hero lead) |
+| `<head>` – meta description | (chưa có) | `<meta name="description">` = đúng câu Meta › Description ở dòng trên | ✅ Meta |
 | Intro – đồng hồ chân thẻ | giờ JST | Giờ Hồ Chí Minh (UTC+7) | ✅ Q4 |
 | Worldspan | Tokyo | Ho Chi Minh City (VN) · Shizuoka (JP) · Fukuoka (JP) | ✅ Q2 |
 | Contact – dòng 1 | Phone / Copy number | Không hiện số điện thoại; đổi dòng này thành LinkedIn → https://www.linkedin.com/in/stepduong/ | ✅ Q1 |
@@ -29,6 +30,7 @@ Ký hiệu: ✅ lấy từ CONTENT.md hoặc người dùng đã chốt · ⚠�
 ## Quyết định (người dùng chốt 2026-12-15)
 - Q1: không hiện số điện thoại. Q2: Ho Chi Minh City, Shizuoka, Fukuoka.
 - Q3: radar như bảng trên. Q4: giờ Hồ Chí Minh. Q5: ghi công ty đã làm. Q6: chỉ EN; JA/VI làm sau.
+- Câu giới thiệu ô Intro lấy từ Meta › Description của CONTENT.md.
 
 ## Tiêu chí nghiệm thu
 1. Mọi ô hiển thị đúng chữ ở cột "Nội dung chốt"; không còn placeholder (Step Duong, Fullstack Developer, Client A–D, Tokyo, Mileage, câu tag cũ).
@@ -37,6 +39,7 @@ Ký hiệu: ✅ lấy từ CONTENT.md hoặc người dùng đã chốt · ⚠�
 4. Đồng hồ chạy theo giờ UTC+7.
 5. Không còn link Instagram, X; link LinkedIn mở tab mới.
 6. Bố cục, hover, sáng/tối ở 360px và 768px vẫn đạt như PR #1.
+7. Ô Intro hiện đúng câu Meta › Description, không bị tràn ở 360px; `<head>` có `<meta name="description">` cùng nội dung.
 
 ## Ngoài phạm vi bản này
 - Experience chi tiết, 6 dự án M-01…M-06, Highlights, Certifications, Education, Languages: để dành cho trang "Project" sau.
