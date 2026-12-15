@@ -110,7 +110,8 @@ h2{font-size:14px}.intro h1{font-size:22px}.intro p{font-size:13px}.mile,.cap{fo
 /* V5 clients */
 .marquee{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);border-radius:0;padding:16px 0;display:flex;align-items:center}
 .marquee div{align-items:center;gap:48px}
-.marquee img{height:26px;width:auto;display:block}
+.marquee .lg{background:#fff;border-radius:10px;padding:10px 16px;display:flex;align-items:center;flex:none}
+.marquee img{height:28px;width:auto;display:block}
 .marquee span{font-size:20px}
 /* V7 wave */
 .wave{display:block;width:100%;height:40px;margin-top:12px;background:none;border-radius:0}

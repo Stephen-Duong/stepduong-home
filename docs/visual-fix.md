@@ -25,13 +25,16 @@ Chỉ sửa giao diện; nội dung giữ theo `docs/content-map.md`.
 - CAREKARTE (sản phẩm): SVG `<symbol id="svg_ck-logo">` trong HTML của `https://www.carekarte.jp/`; quy định dùng logo: `https://www.carekarte.jp/company-info/logo/`.
 - FPT IS (người dùng gửi `https://fpt-is.com/`): SVG `https://cdn.fpt-is.com/vi/FPT-IS-set-logo-09-1715516289.svg` (logo trên header); bản khác cùng bộ: `https://cdn.fpt-is.com/vi/FPT-IS-set-logo-08-1715516291.svg`. Chọn bản nhìn rõ trên khung đen.
 - Freelance (Macau) không có logo, giữ chữ.
+- FrieslandCampina (người dùng gửi `https://careers.frieslandcampina.com/`): SVG inline trong `<a class="header__logo">` của trang đó; bản ở header tô trắng, nên dùng bản màu gốc (xanh) của logo FrieslandCampina từ bộ nhận diện chính thức của `frieslandcampina.com`.
+- Vina Kyoei Steel (người dùng gửi `https://www.vinakyoeisteel.com.vn/`): PNG `https://www.vinakyoeisteel.com.vn/public/frontend/images/logo-vinakyoei.png` (đã kiểm tra tải được); dự phòng `https://www.vinakyoeisteel.com.vn/public/frontend/images/logo.png`.
+- **Màu (người dùng chốt 15/12):** mọi logo giữ màu gốc, không đổi sang trắng đen hay một màu; Care Connect Vietnam trả lại màu xanh gốc. Logo khó đọc trên nền ô thì đổi nền ô (ví dụ thẻ sáng sau từng logo), không đổi màu logo.
 - Logo giữ đúng tỉ lệ, không logo nào bị cắt trong dải chạy.
 
 ## Tiêu chí nghiệm thu
 1. Mode switch là viên thuốc ngang cao 90–100px ở desktop; bấm vẫn đổi sáng/tối.
 2. Đồng hồ có đủ 12 số và vạch phút, các kim chạy đúng giờ UTC+7.
 3. Font chữ toàn trang (trừ wordmark) là Inter Tight.
-4. Clients hiện logo chính thức (không phải bản tự vẽ) chạy ngang, không logo nào bị cắt, không có ảnh lỗi, không link ảnh từ web khác.
+4. Clients hiện logo chính thức của 5 công ty (Care Connect Vietnam, Care Connect Japan, FPT IS, FrieslandCampina, Vina Kyoei Steel), đúng màu gốc, đọc rõ trên nền ô, chạy ngang, không logo nào bị cắt, không có ảnh lỗi, không link ảnh từ web khác.
 5. Radar giữ 5 trục và điểm 5/5/5/4/4, nhãn không bị cắt ở 360px.
 6. Ở 1280×720 trang không có thanh cuộn.
 7. Nút Download CV mở đúng file PDF.
