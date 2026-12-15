@@ -16,7 +16,7 @@ Ký hiệu: ✅ lấy từ CONTENT.md hoặc người dùng đã chốt · ⚠�
 | Worldspan | Tokyo | Ho Chi Minh City (VN) · Shizuoka (JP) · Fukuoka (JP) | ✅ Q2 |
 | Contact – dòng 1 | Phone / Copy number | Không hiện số điện thoại; đổi dòng này thành LinkedIn → https://www.linkedin.com/in/stepduong/ | ✅ Q1 |
 | Contact – E-mail | Email Me | duongnhattinh95@gmail.com | ✅ Contact |
-| Contact – Other | My Resume | Download CV (PDF) | ✅ · ⚠️ file PDF chưa có trong repo, chưa gắn link |
+| Contact – Other | My Resume | My Resume (link tới https://stepduong.io.vn) | ✅ |
 | Contact – mạng xã hội | in / Instagram / X | Chỉ giữ icon LinkedIn | ✅ · bỏ Instagram, X |
 | Statistic | Mileage 1000k | 9+ yrs experience · 15 team (11 Dev + 4 QA) · -87% AWS cost · 12× pipeline · 7,000+ users | ✅ Stat sheet |
 | Currently at | Fullstack Developer / Company placeholder | Team Lead · Care Connect Vietnam (since Jan 2024), logo chữ "C" | ✅ Experience 05 |
