@@ -154,13 +154,13 @@ h2{font-size:12px}
 /* round 3: globe, statistic, clients svg, mode switch */
 :root{--inv:#000;--wave-bg:#222}
 :root.light{--inv:#111;--wave-bg:#eee}
-.globe{display:block;width:96px;height:96px;margin:4px auto 0;border:0;background:none;box-shadow:none;border-radius:0;touch-action:none;user-select:none}
+.globe{display:block;width:min(170px,100%);height:auto;aspect-ratio:1;margin:4px auto 0;border:0;background:none;box-shadow:none;border-radius:0;touch-action:none;user-select:none}
 .stats .mile{color:var(--mute);font-size:12px;margin-top:0}
 .stats .wave{width:100%;height:auto;margin-top:10px;flex:none;overflow:hidden}
 .wave-on{fill:none;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.7 1;animation:wdraw 2.4s ease-out both}
 @keyframes wdraw{from{stroke-dasharray:0 1}to{stroke-dasharray:.7 1}}
 /* clients svg frame */
-.clients .cwrap{position:absolute;left:2%;right:2%;bottom:10px;top:34px}
+.clients .cwrap{position:absolute;left:2%;right:2%;bottom:10px;top:44px}
 .clients .cbg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1}
 .clients h2{position:relative;z-index:3}
 .clients .marquee{position:absolute;left:0;right:0;top:50%;height:48%;margin:0;transform:translateY(-50%);z-index:2;background:none;clip-path:none;border-radius:0;padding:0;display:flex;align-items:center;-webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent)}
