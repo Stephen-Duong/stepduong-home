@@ -23,7 +23,7 @@
   <section class="card world" data-name="worldspan">
     <h2>Worldspan</h2>
     <canvas class="globe" id="globe" width="520" height="520" aria-label="Rotating globe"></canvas>
-    <div class="cap">Ho Chi Minh City (VN)<br>Shizuoka · Fukuoka (JP)</div>
+    <div class="cap" id="place" aria-live="polite"></div>
   </section>
 
   <section class="card contact" data-name="contact">
@@ -39,15 +39,7 @@
   </section>
 
   <section class="card stats" data-name="statistic">
-    <h2>Some Statistic</h2><hr>
-    <div class="mile"><span>Experience</span><span>9+ yrs</span></div>
-    <svg class="wave" viewBox="0 0 560 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path pathLength="1" d="M25 25.5V164C25 180.569 38.431 194 55 194C71.569 194 85 180.569 85 164V55.5C85 38.931 98.431 25.5 115 25.5C131.569 25.5 145 38.931 145 55.5V164C145 180.569 158.431 194 175 194C191.569 194 205 180.569 205 164V55.5C205 38.931 218.431 25.5 235 25.5C251.569 25.5 265 38.931 265 55.5V164C265 180.569 278.431 194 295 194C311.569 194 325 180.569 325 164V55.5C325 38.931 338.431 25.5 355 25.5C371.569 25.5 385 38.931 385 55.5V164C385 180.569 398.431 194 415 194C431.569 194 445 180.569 445 164V55.5C445 38.931 458.431 25.5 475 25.5C491.569 25.5 505 38.931 505 55.5V164C505 180.569 518.431 194 535 194C551.569 194 565 180.569 565 164V55.5" stroke="var(--wave-bg)" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="wave-on" pathLength="1" d="M25 25.5V164C25 180.569 38.431 194 55 194C71.569 194 85 180.569 85 164V55.5C85 38.931 98.431 25.5 115 25.5C131.569 25.5 145 38.931 145 55.5V164C145 180.569 158.431 194 175 194C191.569 194 205 180.569 205 164V55.5C205 38.931 218.431 25.5 235 25.5C251.569 25.5 265 38.931 265 55.5V164C265 180.569 278.431 194 295 194C311.569 194 325 180.569 325 164V55.5C325 38.931 338.431 25.5 355 25.5C371.569 25.5 385 38.931 385 55.5V164C385 180.569 398.431 194 415 194C431.569 194 445 180.569 445 164V55.5C445 38.931 458.431 25.5 475 25.5C491.569 25.5 505 38.931 505 55.5V164C505 180.569 518.431 194 535 194C551.569 194 565 180.569 565 164V55.5" stroke="#FF4D00" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-    <svg class="rsvg" viewBox="-125 -100 250 200" aria-label="Skill radar: Leadership 5, Architecture 5, Database 5, Cloud (AWS) 4, Backend (.NET) 4">
-      <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
-      <g fill="none" stroke="currentColor" stroke-opacity=".12"><polygon points="0,-80 76,-25 47,65 -47,65 -76,-25"/><polygon points="0,-53 51,-17 31,43 -31,43 -51,-17"/><polygon points="0,-27 25,-8 16,22 -16,22 -25,-8"/><path d="M0 0V-80M0 0L76-25M0 0L47 65M0 0L-47 65M0 0L-76-25"/></g>
-      <polygon points="0,-80 76,-25 47,65 -38,52 -61,-20" fill="url(#rg)" fill-opacity=".22" stroke="url(#rg)" stroke-width="2" stroke-linejoin="round"/>
-      <g font-size="9.5" fill="currentColor" text-anchor="middle"><g><rect x="-32.0" y="-94" width="64.0" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="0" y="-83.7">Leadership</text></g><g><rect x="46.8" y="-26" width="74.4" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="84" y="-15.7">Architecture</text></g><g><rect x="25.2" y="76" width="53.6" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="52" y="86.3">Database</text></g><g><rect x="-86.6" y="76" width="69.2" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="-52" y="86.3">Cloud (AWS)</text></g><g><rect x="-124.4" y="-26" width="84.8" height="14" rx="7" fill="rgba(128,128,128,.22)"/><text x="-82" y="-15.7">Backend (.NET)</text></g></g>
-    </svg>
+    <h2>Some Statistic</h2>
   </section>
 
   <section class="card mood" data-name="moodboard">
@@ -60,8 +52,6 @@
   <div class="side">
   <section class="card current" data-name="currently-at">
     <h2>Currently at</h2>
-    <div class="glow"><span class="logo">C</span></div>
-    <p>Team Lead<br>Care Connect Vietnam<br>since Jan 2024</p>
   </section>
 
   <section class="card mode" data-name="mode-switch">
@@ -71,9 +61,13 @@
 
   </div>
 
-  <section class="card clock" data-name="clock">
-    <div class="face"><div id="marks"></div>
-      <i class="h" id="hh"></i><i class="m" id="mm"></i><i class="s" id="ss"></i><b></b>
+  <section class="card clock" data-name="clock" id="clock" tabindex="0" role="button" aria-label="Flip clock">
+    <div class="flipper">
+    <div class="face"><svg class="fsvg" viewBox="0 0 922 922" fill="none" aria-hidden="true"><defs><clipPath id="face-clip"><rect width="922" height="922" rx="461"/></clipPath></defs><g clip-path="url(#face-clip)"><rect width="922" height="922" rx="461" fill="#59CAFF"/><circle cx="461" cy="461" r="380" fill="#0144AA"/><path fill="#59CAFF" d="M461 0h517v461H461z"/><path fill-rule="evenodd" clip-rule="evenodd" d="m242.169 242 438.344 438.344-.909.908c-121.117 120.136-316.69 119.832-437.431-.909C121.128 559.298 121.127 363.046 242.169 242Z" fill="#E44DD0"/><path fill-rule="evenodd" clip-rule="evenodd" d="M460.999 460.984V202.002h1.075C601.451 202.57 714.872 313.151 720 451.408v9.576H460.999Z" fill="#FF411F"/></g></svg>
+      <div class="arm a-h"><i></i></div><div class="arm a-m"><i></i></div><div class="arm a-s"><i></i></div>
+      <svg class="hub" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6" fill="#fff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M6 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2A6 6 0 1 0 6 0a6 6 0 0 0 0 12Z" fill="#FF4800"/></svg>
+    </div>
+    <div class="back" aria-hidden="true"><svg viewBox="0 0 740 740"><g><image href="assets/clock/dial-outer.svg" x="-2.5" y="-2.5" width="745" height="745"/><image href="assets/clock/dial-middle.svg" x="19" y="19" width="702" height="702"/><image href="assets/clock/dial-inner.svg" x="38" y="38" width="664" height="664"/><image href="assets/clock/dial-ticks.svg" x="62" y="62" width="616" height="616"/><image href="assets/clock/dial-numbers.svg" x="104" y="96" width="530" height="548"/></g><image href="assets/clock/arm-white.svg" x="303" y="289" width="166" height="166"/><defs><clipPath id="bh-clip"><polygon points="0,29.358 385.642,415 0,415"/></clipPath><clipPath id="bm-clip"><polygon points="0,29.358 385.642,415 443,415 443,0 0,0"/></clipPath><mask id="hub-mask"><rect width="740" height="740" fill="black"/><circle cx="370" cy="370" r="39.0673" fill="white"/></mask></defs><g id="b-h"><image href="assets/clock/arm-black.svg" width="443" height="415" clip-path="url(#bh-clip)"/></g><g id="b-m"><image href="assets/clock/arm-black.svg" width="443" height="415" clip-path="url(#bm-clip)"/></g><g id="b-s"><image href="assets/clock/arm-yellow.svg" width="304" height="258"/></g><g mask="url(#hub-mask)"><image href="assets/clock/arm-yellow.svg" x="304.5138" y="313.4543" width="304" height="258"/></g></svg></div>
     </div>
   </section>
 
