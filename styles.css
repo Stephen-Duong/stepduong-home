@@ -188,3 +188,47 @@ h2{font-size:12px}
 :root.light .switch span{left:8px;transform:translateX(0);background:#F05C00!important}
 :root.light .switch .moon{opacity:0}
 @media(max-width:480px){.switch span{top:6px;bottom:6px}}
+
+/* round 5 (spec docs/round5-spec.md) */
+:root{--r5-t:#BBB;--r5-lab:#777;--r5-val:rgba(255,255,255,.7);--r5-chip:#BBB;--r5-chipt:#FFF}
+:root.light{--r5-t:#333;--r5-lab:#999;--r5-val:rgba(0,0,0,.7);--r5-chip:#333;--r5-chipt:#000}
+/* 1 info: name, title, intro all same size and font */
+.who b,.who small,.intro p{font-family:"Inter Tight",system-ui,sans-serif;font-size:10.7px;line-height:1.4;color:var(--r5-t)}
+.who b{font-weight:500}.who small{font-weight:400;display:block}
+/* 2 globe: place name bottom right, hidden at 360 */
+.world .cap{left:auto;right:14px;text-align:right;font-size:11px;color:var(--r5-lab);transition:opacity .2s}
+.world .cap.off{opacity:0}
+@media(max-width:480px){.world .cap{display:none}}
+/* 3 contact */
+.contact .row>span{font-size:9.1px;font-weight:400;color:var(--r5-lab)}
+.contact .btn{font-size:11.4px;font-weight:400;color:var(--r5-val)}
+.contact .btn[href^=mailto]{font-size:11.4px;letter-spacing:0}
+.contact .social .btn{font-size:22px}
+@media(max-width:860px){.contact .row>span{font-size:9.5px}.contact .btn{font-size:11.9px}}
+@media(max-width:480px){.contact h2{font-size:8px}.contact .row>span{font-size:8px}.contact .btn{font-size:8px}.contact .social .btn{font-size:22px}}
+/* 4,5 empty cards: frame + title only */
+.stats,.current{display:block}
+/* 6 clock */
+.clock{background:transparent;overflow:visible}
+.face{border:0;background:none;container-type:normal}
+.fsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.arm{position:absolute;left:50%;top:50%;width:92%;height:92%;pointer-events:none;transform:translate(-50%,-50%)}
+.arm.a-h{width:80%;height:80%}
+.arm i{position:absolute;left:50%;top:50%;height:50%;width:4px;transform:translate(-50%,-100%);transform-origin:center bottom;border-radius:999px;background:#333;margin:0}
+.arm.a-h i{width:6px}
+.arm.a-s i{width:3px;background:#f00;box-shadow:0 0 2px rgba(0,0,0,.24)}
+.face .hub{position:absolute;left:50%;top:50%;width:12px;height:12px;transform:translate(-50%,-50%);z-index:10}
+/* 7 clients */
+.clients{--card:#F5F5F5;--line:#DBDBDB;--mute:#999}
+:root:not(.light) .clients{--card:#141414;--line:#333;--mute:#777}
+.clients h2{color:var(--mute);font-size:27.9px}
+@media(max-width:860px){.clients h2{font-size:29px}}
+@media(max-width:480px){.clients h2{font-size:16px}}
+/* 8 skill tags */
+.chips{gap:5.6px}
+.chips span{font-size:9.88px;line-height:1;height:21px;display:inline-flex;align-items:center;padding:2.8px 7.1px 1.4px;border:1px solid var(--r5-chip);border-radius:999px;color:var(--r5-chipt);background:transparent}
+@media(max-width:860px){.chips{gap:5.8px}.chips span{font-size:10.29px;height:21.8px}}
+@media(max-width:480px){.chips{gap:2.7px}.chips span{font-size:4.79px;height:11.2px}}
+.clock{width:100%;height:auto;max-width:none;aspect-ratio:1;align-self:center;justify-self:center}
+@media(min-width:861px){.clock{width:min(100%,calc((100vh - 72px)/3 - 8px))}}
+@media(max-width:860px){.clock{max-width:200px}}
