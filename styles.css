@@ -196,7 +196,7 @@ h2{font-size:12px}
 .who b,.who small,.intro p{font-family:"Inter Tight",system-ui,sans-serif;font-size:10.7px;line-height:1.4;color:var(--r5-t)}
 .who b{font-weight:500}.who small{font-weight:400;display:block}
 /* 2 globe: place name bottom right, hidden at 360 */
-.world .cap{left:auto;right:14px;text-align:right;font-size:11px;color:var(--r5-lab);transition:opacity .2s}
+.world .cap{left:auto;right:10px;bottom:8px;text-align:right;font-size:11px;color:var(--r5-lab);transition:opacity .2s}
 .world .cap.off{opacity:0}
 @media(max-width:480px){.world .cap{display:none}}
 /* 3 contact */
