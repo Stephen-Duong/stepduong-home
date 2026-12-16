@@ -154,7 +154,10 @@ h2{font-size:12px}
 /* round 3: globe, statistic, clients svg, mode switch */
 :root{--inv:#000;--wave-bg:#222}
 :root.light{--inv:#111;--wave-bg:#eee}
-.globe{display:block;width:min(170px,100%);height:auto;aspect-ratio:1;margin:4px auto 0;border:0;background:none;box-shadow:none;border-radius:0;touch-action:none;user-select:none}
+.world{container-type:inline-size}
+/* size like original: globe fills the cell content width (~84% of original square cell); <=860px the cell is 1/3 of viewport (original 3-up row) */
+.globe{display:block;width:100cqw;max-width:800px;height:auto;aspect-ratio:1;margin:4px auto 0;border:0;background:none;box-shadow:none;border-radius:0;touch-action:none;user-select:none}
+@media(max-width:860px){.globe{width:min(100cqw,calc((100vw - 32px)/3*.84))}}
 .stats .mile{color:var(--mute);font-size:12px;margin-top:0}
 .stats .wave{width:100%;height:auto;margin-top:10px;flex:none;overflow:hidden}
 .wave-on{fill:none;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.7 1;animation:wdraw 2.4s ease-out both}
