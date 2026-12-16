@@ -245,3 +245,9 @@ h2{font-size:12px}
 .face{backface-visibility:hidden}
 .back{position:absolute;inset:0;backface-visibility:hidden;transform:rotateY(180deg)}
 .back svg{display:block;width:100%;height:100%;overflow:visible}
+
+/* round 5: globe never taller than its card (short viewports, e.g. 1280x620) */
+@media(min-width:861px){
+.world{container-type:size}
+.globe{width:min(100cqw,calc(100cqh - 4px));margin-top:-17px}
+}
