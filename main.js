@@ -1,7 +1,9 @@
 const $=id=>document.getElementById(id);
 const words=['team lead.','solution architect.','problem solver.'];let w=0,c=0,del=false;
-(function type(){const t=words[w];c+=del?-1:1;$('typed').textContent=t.slice(0,c);
- let d=del?50:90;if(!del&&c===t.length){del=true;d=1400}else if(del&&c===0){del=false;w=(w+1)%words.length;d=300}setTimeout(type,d)})();
+const RM=matchMedia("(prefers-reduced-motion: reduce)");let tt=null;
+function type(){clearTimeout(tt);if(RM.matches){w=0;c=words[0].length;del=false;$("typed").textContent=words[0];return}const t=words[w];c+=del?-1:1;$('typed').textContent=t.slice(0,c);
+ let d=del?50:90;if(!del&&c===t.length){del=true;d=1400}else if(del&&c===0){del=false;w=(w+1)%words.length;d=300}tt=setTimeout(type,d)}
+type();RM.addEventListener("change",()=>{if(RM.matches){type()}else{w=0;c=0;del=false;type()}});
 const TZ='Asia/Ho_Chi_Minh';
 function tick(){const n=new Date();
  $('date').textContent=n.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:TZ});
