@@ -259,3 +259,10 @@ body,button,.card,.btn,.switch span,.switch .moon,.world .cap,.arm.a-s,.flipper{
 .marquee div{animation:none!important;transform:none!important}
 .wave-on{animation:none!important;stroke-dasharray:.7 1!important}
 }
+
+/* round 8: clock follows theme; hands float 40px above the face */
+.face{transform-style:preserve-3d}
+.face .fsvg{backface-visibility:hidden}
+.face .arm,.face .hub{backface-visibility:hidden;translate:0 0 40px}
+.clock.init .flipper,.clock.init .arm.a-s,.arm.a-s.snap{transition:none!important}
+@media (prefers-reduced-motion:reduce){.arm.a-s{transition:none!important}}
