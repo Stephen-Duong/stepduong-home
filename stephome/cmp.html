@@ -1,0 +1,4 @@
+<!doctype html><body style="margin:0;background:#888;overflow:hidden"><script>
+const q=new URLSearchParams(location.search),w=+q.get('w')||1440,h=+q.get('h')||900,u=q.get('u'),s=Math.min(1,1250/w);
+document.write(`<iframe id=f src="${u}" style="width:${w}px;height:${h}px;border:0;background:#fff;transform:scale(${s});transform-origin:0 0"></iframe>`)
+</script>
