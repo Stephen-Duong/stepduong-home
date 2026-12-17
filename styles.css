@@ -251,3 +251,11 @@ h2{font-size:12px}
 .world{container-type:size}
 .globe{width:min(100cqw,calc(100cqh - 4px));margin-top:-17px}
 }
+
+/* round 6: prefers-reduced-motion (design system: decorative motion stops, info/user actions apply instantly) */
+@media (prefers-reduced-motion:reduce){
+body,button,.card,.btn,.switch span,.switch .moon,.world .cap,.arm.a-s,.flipper{transition:none!important}
+.caret{animation:none!important}
+.marquee div{animation:none!important;transform:none!important}
+.wave-on{animation:none!important;stroke-dasharray:.7 1!important}
+}
