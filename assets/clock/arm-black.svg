@@ -52,12 +52,12 @@
 <feBlend mode="normal" in2="shape" result="effect1_innerShadow_1852_77863"/>
 </filter>
 <linearGradient id="paint0_linear_1852_77863" x1="455.639" y1="98.9173" x2="359.594" y2="98.9173" gradientUnits="userSpaceOnUse">
-<stop offset="0.0119919" stop-color="#E5E5E5"/>
-<stop offset="1" stop-color="#D5D1D1"/>
+<stop offset="0.0119919" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff"/>
 </linearGradient>
 <linearGradient id="paint1_linear_1852_77863" x1="64.1343" y1="360.895" x2="22.5457" y2="384.906" gradientUnits="userSpaceOnUse">
-<stop offset="0.0119919" stop-color="#E5E5E5"/>
-<stop offset="1" stop-color="#D5D1D1"/>
+<stop offset="0.0119919" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff"/>
 </linearGradient>
 </defs>
 </svg>
