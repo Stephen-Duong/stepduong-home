@@ -240,6 +240,7 @@ h2{font-size:12px}
 :root.light .clients{--inv:#fff}
 /* 6 clock: flip to back dial (click / Enter), 0.8s like the original */
 .clock{perspective:1200px;cursor:pointer;outline:none}
+.clock:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .flipper{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.22,1,.36,1)}
 .clock.flipped .flipper{transform:rotateY(180deg)}
 .face{backface-visibility:hidden}
