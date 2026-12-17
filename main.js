@@ -13,11 +13,13 @@ tick();setInterval(tick,1000);
 const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'numeric',minute:'numeric',second:'numeric',hourCycle:'h23'});
 const aH=document.querySelector('.a-h'),aM=document.querySelector('.a-m'),aS=document.querySelector('.a-s');
 const ease=(()=>{const x1=.4,y1=2.2,x2=.5,y2=1,bz=(t,a,b)=>3*(1-t)*(1-t)*t*a+3*(1-t)*t*t*b+t*t*t;return p=>{let lo=0,hi=1,t=p;for(let i=0;i<30;i++){t=(lo+hi)/2;bz(t,x1,x2)<p?lo=t:hi=t}return bz(t,y1,y2)}})();
-let lastSec=null,fromA=0,toA=0,t0=0,snapNext=true;
+let sec0=null,base0=0,lastSec=null,fromA=0,toA=0,t0=0,snapNext=true;
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)snapNext=true});
 (function hands(){const n=new Date(),p=Object.fromEntries(fmt.formatToParts(n).map(x=>[x.type,+x.value]));
  const s=p.second+n.getMilliseconds()/1000,mi=p.minute+s/60,h=(p.hour%12)+mi/60,sec=Math.floor(n/1000);
- if(sec!==lastSec){const instant=snapNext||lastSec===null||RM.matches||sec-lastSec>1;fromA=instant?sec*6:lastSec*6;toA=sec*6;t0=performance.now();lastSec=sec;
+ if(sec0===null){sec0=sec;base0=p.second*6}
+ const ang=q=>base0+(q-sec0)*6;
+ if(sec!==lastSec){const instant=snapNext||lastSec===null||RM.matches||sec-lastSec>1;fromA=instant?ang(sec):ang(lastSec);toA=ang(sec);t0=performance.now();lastSec=sec;
   if(instant){aS.classList.add("snap");requestAnimationFrame(()=>requestAnimationFrame(()=>aS.classList.remove("snap")))}snapNext=false}
  const k=Math.min(1,(performance.now()-t0)/300),sa=RM.matches||k>=1?toA:fromA+(toA-fromA)*ease(k);
  aS.style.transform=`translate(-50%,-50%) rotate(${toA}deg)`;aM.style.transform=`translate(-50%,-50%) rotate(${mi*6}deg)`;aH.style.transform=`translate(-50%,-50%) rotate(${h*30}deg)`;
