@@ -7,80 +7,107 @@
 <title>Duong Nhat Tinh — Team Lead · Solution Architect</title>
 <link rel="canonical" href="https://stepduong.io.vn/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="ld-seam bg-seam" aria-hidden="true"></div>
-<main class="bento" id="top">
 
-  <section class="card intro" data-name="intro">
-    <div class="who"><span class="dot"></span><div><b>Duong Nhat Tinh</b><small>Team Lead · Solution Architect</small></div></div>
-    <hr>
-    <h1>I am a <span id="typed" class="muted"></span><i class="caret"></i></h1>
-    <p>Team Lead and Solution Architect in Ho Chi Minh City. 9+ years in software engineering, 4+ years leading teams that deliver enterprise systems for Japanese customers.</p>
-    <div class="foot"><span id="date"></span><span id="time"></span></div>
-  </section>
+<div class="page" id="top">
 
-  <section class="card world" data-name="worldspan">
-    <h2>Worldspan</h2>
-    <canvas class="globe" id="globe" width="520" height="520" aria-label="Rotating globe"></canvas>
-    <div class="cap" id="place" aria-live="polite"></div>
-  </section>
-
-  <section class="card contact" data-name="contact">
-    <h2>Contact</h2><span class="arrow">↗</span>
-    <div class="rows">
-      <div class="row"><span>LinkedIn:</span><a class="btn" href="https://www.linkedin.com/in/stepduong/" target="_blank" rel="noopener noreferrer">stepduong</a></div>
-      <div class="row"><span>E-mail:</span><a class="btn" href="mailto:duongnhattinh95@gmail.com">duongnhattinh95@gmail.com</a></div>
+  <header class="top">
+    <h1 class="welcome">Welcome <span>to my little corner</span></h1>
+    <div class="top-r">
+      <nav class="tabs" aria-label="Main">
+        <a class="on" href="#top" aria-current="page"><i></i>Dashboard</a>
+        <a href="#top" aria-disabled="true">Projects</a>
+      </nav>
+      <div class="theme" role="group" aria-label="Theme">
+        <button type="button" data-theme="light" aria-label="Light mode"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+        <button type="button" data-theme="dark" aria-label="Dark mode"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+      </div>
     </div>
-    <div class="rows bottom">
-      <div class="row"><span>Other:</span><a class="btn" href="https://stepwise.stepduong.io.vn/" target="_blank" rel="noopener noreferrer">My Resume</a></div>
-      <div class="social"><a class="btn" href="https://www.linkedin.com/in/stepduong/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a></div>
+  </header>
+
+  <main class="grid">
+    <!-- top: info + contact; the cat on the right runs down through the middle row -->
+    <div class="g-top">
+    <section class="card profile">
+      <!-- zone 1: avatar -->
+      <div class="pav"><div class="avatar"><img src="assets/avatar.webp" alt="Illustrated portrait of Duong Nhat Tinh" width="1024" height="1024"></div></div>
+      <!-- zone 2: text (name + role, a rule, then description and date/time) -->
+      <div class="pt">
+        <div class="phead">
+          <h2 class="name">Duong Nhat Tinh</h2>
+          <p class="role">Team Lead · Solution Architect · Ho Chi Minh City</p>
+          <p class="iam">I am a <span id="typed" class="muted"></span><i class="caret"></i></p>
+        </div>
+        <hr class="prule">
+        <p class="bio">9+ years in software engineering, 4+ years leading teams that deliver enterprise systems for Japanese customers, bridging business goals with clean architecture.</p>
+        <p class="foot"><span id="date"></span><span id="time"><span id="hm"></span><span id="ss" class="sec"></span><span id="tz"></span></span></p>
+      </div>
+    </section>
+
+    <section class="card contact">
+      <h2 class="ct">Contact</h2>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/stepduong/" target="_blank" rel="noopener noreferrer"><span class="ic"><b>in</b></span><span class="lb">LinkedIn</span><span class="vl">stepduong</span></a></li>
+        <li><a href="mailto:duongnhattinh95@gmail.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span class="lb">Email</span><span class="vl">duongnhattinh95@gmail.com</span></a></li>
+        <li><a href="https://stepwise.stepduong.io.vn/" target="_blank" rel="noopener noreferrer"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 3.5h6.5l4 4v13H7z"/><path d="M13.5 3.5v4h4M10 12.5h5M10 16h5"/></svg></span><span class="lb">Resume</span><span class="vl">My Resume</span></a></li>
+      </ul>
+    </section>
+
     </div>
-  </section>
 
-  <section class="card stats" data-name="statistic">
-    <h2>Some Statistic</h2>
-  </section>
+    <section class="card hobby" aria-label="Hobbies">
+      <img class="on" src="assets/hobbies/fishing.webp" alt="Pixel-art robot cat reeling in a marlin from a fishing boat" data-k="fishing">
+      <img src="assets/hobbies/football.webp" alt="Pixel-art robot cat dribbling a football" data-k="football" loading="lazy">
+      <img src="assets/hobbies/badminton.webp" alt="Pixel-art robot cat smashing a shuttlecock" data-k="badminton" loading="lazy">
+      <div class="hb" role="group" aria-label="Pick a hobby">
+        <button type="button" class="on" data-k="fishing" aria-label="Fishing" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M6.5 12c2.4-3.3 5.6-4.8 8.6-4.8 2.9 0 5.2 1.9 6.9 4.8-1.7 2.9-4 4.8-6.9 4.8-3 0-6.2-1.5-8.6-4.8z"/><path d="M6.5 12 2 8.3v7.4z"/><circle cx="17.6" cy="11" r=".6"/></svg></button>
+        <button type="button" data-k="football" aria-label="Football" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 8 3.8 2.8-1.5 4.4H9.7l-1.5-4.4z"/><path d="M12 8V3M15.8 10.8l4.6-1.6M14.3 15.2l2.8 3.9M9.7 15.2l-2.8 3.9M8.2 10.8 3.6 9.2"/></svg></button>
+        <button type="button" data-k="badminton" aria-label="Badminton" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9.6 15.5 6.5 3.5h11l-3.1 12z"/><path d="M10.3 3.5l1.1 12M13.7 3.5l-1.1 12M7.6 8.3h8.8"/><path d="M9.6 15.5h4.8v1.7a2.4 2.4 0 0 1-4.8 0z"/></svg></button>
+      </div>
+    </section>
 
-  <section class="card mood" data-name="moodboard">
-    <h2>Moodboard</h2>
-    <div class="wordmark">stepduong</div>
-    <div class="tag">Enterprise systems for Japanese customers.</div>
-    <div class="chips"><span>Leadership</span><span>Architecture</span><span>AWS</span><span>.NET</span><span>Angular</span><span>Database</span></div>
-  </section>
+    <!-- middle: square globe + clients -->
+    <div class="g-mid">
+    <section class="card world">
+      <h2 class="ct">Places I've been</h2>
+      <div class="gbox"><canvas class="globe" id="globe" width="400" height="400" aria-label="Rotating globe with markers on Vietnam, Japan, Thailand and Indonesia"></canvas></div>
+      <p class="cap" id="place" aria-live="polite"></p>
+    </section>
 
-  <div class="side">
-  <section class="card current" data-name="currently-at">
-    <h2>Currently at</h2>
-  </section>
+    <section class="card clients">
+      <h2 class="ct">Clients</h2>
+      <div class="cwrap"><svg class="cbg" viewBox="0 0 1631 339" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M20 284C8.9543 284 0 275.046 0 264V83.4917C0 78.1874 2.10714 73.1003 5.85787 69.3496L69.3496 5.85786C73.1003 2.10714 78.1874 0 83.4917 0H289C299.493 0 308 8.50659 308 19V19C308 30.0457 316.954 39 328 39H585C596.046 39 605 30.0457 605 19V19C605 8.50659 613.507 0 624 0H1611C1622.05 0 1631 8.95431 1631 20V319C1631 330.046 1622.05 339 1611 339H160.998C149.952 339 140.998 330.046 140.998 319V304C140.998 292.954 132.044 284 120.998 284H20Z" fill="var(--inv)"/></svg><div class="marquee"><div><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span></div></div></div>
+    </section>
 
-  <section class="card mode" data-name="mode-switch">
-    <small>Mode switch</small>
-    <button type="button" id="mode" class="switch" aria-label="Toggle light/dark"><span><svg class="moon" viewBox="0 0 85 85"><path fill-rule="evenodd" clip-rule="evenodd" d="M50.0003 0.659719C47.5656 0.226208 45.0592 0 42.5 0C19.0279 0 0 19.0279 0 42.5C0 65.9721 19.0279 85 42.5 85C65.9721 85 85 65.9721 85 42.5C85 42.4467 84.9999 42.3935 84.9997 42.3403C65.1554 38.8069 50.077 21.5013 50.0003 0.659719Z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
-  </section>
-
-  </div>
-
-  <section class="card clock" data-name="clock" id="clock" tabindex="0" role="button" aria-label="Flip clock">
-    <div class="flipper">
-    <div class="face"><svg class="bl bl-dial" viewBox="0 0 740 740"><image href="assets/clock/green-dial.svg" width="740" height="740"/></svg><svg class="bl bl-h" viewBox="0 0 740 740"><defs><linearGradient id="gh-l" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#bdbdbd"/><stop offset="1" stop-color="#f2f2f2"/></linearGradient><linearGradient id="gh-r" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e6e6e"/><stop offset="1" stop-color="#a9a9a9"/></linearGradient></defs><g id="g-h" transform="translate(370 370)"><path d="M0 -188L-15 0L0 42Z" fill="url(#gh-l)"/><path d="M0 -188L15 0L0 42Z" fill="url(#gh-r)"/></g></svg><svg class="bl bl-m" viewBox="0 0 740 740"><g id="g-m" transform="translate(370 370)"><path d="M0 -292L-12 0L0 40Z" fill="url(#gh-l)"/><path d="M0 -292L12 0L0 40Z" fill="url(#gh-r)"/></g></svg><svg class="bl bl-s" viewBox="0 0 740 740"><g id="g-s" transform="translate(370 370)"><path d="M0 -296V92" stroke="#f4c21c" stroke-width="4" stroke-linecap="round"/><path d="M0 92L12 118L0 144L-12 118Z" stroke="#f4c21c" stroke-width="4" stroke-linejoin="round"/></g><circle cx="370" cy="370" r="22" fill="#a8a8a8" stroke="#6f6f6f" stroke-width="2"/><circle cx="370" cy="370" r="13" fill="#f4c21c"/><circle cx="370" cy="370" r="4.5" fill="#8a6700"/></svg></div>
-    <div class="back" aria-hidden="true"><svg class="bl bl-dial" viewBox="0 0 740 740"><g><image href="assets/clock/dial-outer.svg" x="-2.5" y="-2.5" width="745" height="745"/><image href="assets/clock/dial-middle.svg" x="19" y="19" width="702" height="702"/><image href="assets/clock/dial-inner.svg" x="38" y="38" width="664" height="664"/><image href="assets/clock/dial-ticks.svg" x="62" y="62" width="616" height="616"/><image href="assets/clock/dial-numbers.svg" x="104" y="96" width="530" height="548"/></g></svg><svg class="bl bl-pad" viewBox="0 0 740 740"><image href="assets/clock/arm-white.svg" x="303" y="289" width="166" height="166"/></svg><svg class="bl bl-h" viewBox="0 0 740 740"><defs><clipPath id="bh-clip"><polygon points="0,29.358 385.642,415 0,415"/></clipPath></defs><g id="b-h"><image href="assets/clock/arm-black.svg" width="443" height="415" clip-path="url(#bh-clip)"/></g></svg><svg class="bl bl-m" viewBox="0 0 740 740"><defs><clipPath id="bm-clip"><polygon points="0,29.358 385.642,415 443,415 443,0 0,0"/></clipPath></defs><g id="b-m"><image href="assets/clock/arm-black.svg" width="443" height="415" clip-path="url(#bm-clip)"/></g></svg><svg class="bl bl-s" viewBox="0 0 740 740"><defs><mask id="hub-mask"><rect width="740" height="740" fill="black"/><circle cx="370" cy="370" r="39.0673" fill="white"/></mask></defs><g id="b-s"><image href="assets/clock/arm-second-flat.svg" width="304" height="258"/></g><g mask="url(#hub-mask)"><image href="assets/clock/arm-second-flat.svg" x="304.5138" y="313.4543" width="304" height="258"/></g></svg></div>
     </div>
-  </section>
 
-  <section class="card clients" data-name="clients">
-    <h2>Clients</h2>
-    <div class="cwrap"><svg class="cbg" viewBox="0 0 1631 339" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M20 284C8.9543 284 0 275.046 0 264V83.4917C0 78.1874 2.10714 73.1003 5.85787 69.3496L69.3496 5.85786C73.1003 2.10714 78.1874 0 83.4917 0H289C299.493 0 308 8.50659 308 19V19C308 30.0457 316.954 39 328 39H585C596.046 39 605 30.0457 605 19V19C605 8.50659 613.507 0 624 0H1611C1622.05 0 1631 8.95431 1631 20V319C1631 330.046 1622.05 339 1611 339H160.998C149.952 339 140.998 330.046 140.998 319V304C140.998 292.954 132.044 284 120.998 284H20Z" fill="var(--inv)"/></svg><div class="marquee"><div><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span><span class="lg"><img src="assets/clients/care-connect-vietnam.svg" alt="Care Connect Vietnam"></span><span class="lg"><img src="assets/clients/care-connect-japan.svg" alt="Care Connect Japan"></span><span class="lg"><img src="assets/clients/fpt-is.svg" alt="FPT Information System"></span><span class="lg"><img src="assets/clients/frieslandcampina.svg" alt="FrieslandCampina"></span><span class="lg"><img src="assets/clients/vina-kyoei-steel.png" alt="Vina Kyoei Steel"></span></div></div>
-  </section>
+    <!-- bottom -->
+    <section class="card hello">
+      <p class="ct">Hi, I am</p>
+      <div class="wm"><p class="wordmark">stepduong</p></div>
+      <p class="tag">Enterprise systems for Japanese customers.</p>
+      <div class="skills">
+        <h2 class="ct">Skills</h2>
+        <ul class="chips"><li>Leadership</li><li>Solution Architecture</li><li>AWS</li><li>.NET</li><li>Angular</li><li>Database</li><li>Agile / Scrum</li><li>Japanese customers</li></ul>
+      </div>
+    </section>
 
-</main>
+    <div class="clockcell">
+      <div class="clock" id="clock" tabindex="0" role="button" aria-label="Flip clock">
+        <div class="flipper">
+        <div class="face"><svg class="bl bl-dial" viewBox="0 0 740 740"><image href="assets/clock/green-dial.svg" width="740" height="740"/></svg><svg class="bl bl-h" viewBox="0 0 740 740"><defs><linearGradient id="gh-l" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#bdbdbd"/><stop offset="1" stop-color="#f2f2f2"/></linearGradient><linearGradient id="gh-r" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6e6e6e"/><stop offset="1" stop-color="#a9a9a9"/></linearGradient></defs><g id="g-h" transform="translate(370 370)"><path d="M0 -188L-15 0L0 42Z" fill="url(#gh-l)"/><path d="M0 -188L15 0L0 42Z" fill="url(#gh-r)"/></g></svg><svg class="bl bl-m" viewBox="0 0 740 740"><g id="g-m" transform="translate(370 370)"><path d="M0 -292L-12 0L0 40Z" fill="url(#gh-l)"/><path d="M0 -292L12 0L0 40Z" fill="url(#gh-r)"/></g></svg><svg class="bl bl-s" viewBox="0 0 740 740"><g id="g-s" transform="translate(370 370)"><path d="M0 -296V92" stroke="#f4c21c" stroke-width="4" stroke-linecap="round"/><path d="M0 92L12 118L0 144L-12 118Z" stroke="#f4c21c" stroke-width="4" stroke-linejoin="round"/></g><circle cx="370" cy="370" r="22" fill="#a8a8a8" stroke="#6f6f6f" stroke-width="2"/><circle cx="370" cy="370" r="13" fill="#f4c21c"/><circle cx="370" cy="370" r="4.5" fill="#8a6700"/></svg></div>
+        <div class="back" aria-hidden="true"><svg class="bl bl-dial" viewBox="0 0 740 740"><g><image href="assets/clock/dial-outer.svg" x="-2.5" y="-2.5" width="745" height="745"/><image href="assets/clock/dial-middle.svg" x="19" y="19" width="702" height="702"/><image href="assets/clock/dial-inner.svg" x="38" y="38" width="664" height="664"/><image href="assets/clock/dial-ticks.svg" x="62" y="62" width="616" height="616"/><image href="assets/clock/dial-numbers.svg" x="104" y="96" width="530" height="548"/></g></svg><svg class="bl bl-pad" viewBox="0 0 740 740"><image href="assets/clock/arm-white.svg" x="303" y="289" width="166" height="166"/></svg><svg class="bl bl-h" viewBox="0 0 740 740"><defs><clipPath id="bh-clip"><polygon points="0,29.358 385.642,415 0,415"/></clipPath></defs><g id="b-h"><image href="assets/clock/arm-black.svg" width="443" height="415" clip-path="url(#bh-clip)"/></g></svg><svg class="bl bl-m" viewBox="0 0 740 740"><defs><clipPath id="bm-clip"><polygon points="0,29.358 385.642,415 443,415 443,0 0,0"/></clipPath></defs><g id="b-m"><image href="assets/clock/arm-black.svg" width="443" height="415" clip-path="url(#bm-clip)"/></g></svg><svg class="bl bl-s" viewBox="0 0 740 740"><defs><mask id="hub-mask"><rect width="740" height="740" fill="black"/><circle cx="370" cy="370" r="39.0673" fill="white"/></mask></defs><g id="b-s"><image href="assets/clock/arm-second-flat.svg" width="304" height="258"/></g><g mask="url(#hub-mask)"><image href="assets/clock/arm-second-flat.svg" x="304.5138" y="313.4543" width="304" height="258"/></g></svg></div>
+        </div>
+      </div>
+    </div>
+  </main>
 
-<nav class="dock" aria-label="Main">
-  <div class="tabs"><button type="button" class="on">Dashboard</button><button type="button">Project</button></div>
-  <div class="ico"><button type="button" aria-label="Grid">▦</button></div>
-</nav>
+</div>
 <script src="assets/ledger-seam.js"></script>
 <script src="main.js"></script>
 <script type="module" src="globe.js"></script>
