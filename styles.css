@@ -265,3 +265,16 @@ body,button,.card,.btn,.switch span,.switch .moon,.world .cap,.flipper{transitio
 /* green front: darker shadows on the dark dial; hub sits on the second-hand layer */
 .face .bl-h,.face .bl-m{filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
 .face .bl-s{filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+
+/* background: Ledger Seam. dark = black above, light grey below; light = white above, dark grey below. Cards are slightly see-through in both */
+.bg-seam{position:fixed;inset:0;z-index:0;pointer-events:none;--seam-from:#000;--seam-to:#5a5a5a;--font-mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace}
+:root.light .bg-seam{--seam-from:#f2f2f2;--seam-to:#3a3a3a}
+.bento{position:relative;z-index:1}
+:root:not(.light) .card:not(.clock):not(.mode){background:rgba(20,20,20,.72)}
+:root:not(.light) .switch{background:rgba(20,20,20,.72)}
+:root.light .card:not(.clock):not(.mode){background:rgba(255,255,255,.72)}
+:root.light .switch{background:rgba(245,245,245,.72)}
+
+/* text on the see-through cards: no grey, white in dark mode and black in light mode */
+:root{--txt-strong:#fff}:root.light{--txt-strong:#000}
+.card h2,.intro .who b,.intro .who small,.intro p,.intro .muted,.intro .foot span,.world .cap,.contact .arrow,.contact span,.contact .btn,.mood .wordmark,.mode small{color:var(--txt-strong)!important}

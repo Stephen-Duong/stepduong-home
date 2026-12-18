@@ -30,4 +30,7 @@ const clk=$("clock");const flip=()=>clk.classList.toggle("flipped");
 const root=document.documentElement,syncFace=()=>clk.classList.toggle("flipped",root.classList.contains("light")); // dark = green front, light = white back
 clk.classList.add("init");syncFace();requestAnimationFrame(()=>requestAnimationFrame(()=>clk.classList.remove("init")));
 clk.addEventListener("click",flip);clk.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}});
-$('mode').onclick=()=>{root.classList.toggle('light');syncFace()};
+// background: Ledger Seam, fixed behind the cards; its colours follow the theme (re-read on toggle)
+const SEAM_TEXT='DUONG NHAT TINH · TEAM LEAD · SOLUTION ARCHITECT · LEADERSHIP · ARCHITECTURE · AWS · .NET · ANGULAR · DATABASE · ';
+const seam=window.LedgerSeam?LedgerSeam(document.querySelector('.bg-seam'),{text:SEAM_TEXT,scroll:false}):null;
+$('mode').onclick=()=>{root.classList.toggle('light');syncFace();if(seam)seam.setText(SEAM_TEXT)};
